@@ -1,0 +1,5 @@
+# b3pyweb - Apache (Plesk) protection. With nginx only, see README.md.
+Options -Indexes
+<FilesMatch "^(config\.php|config\.sample\.php|README\.md)$">
+    Require all denied
+</FilesMatch>
