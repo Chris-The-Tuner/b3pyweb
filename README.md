@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/favicon.svg" width="96" height="96" alt="b3pyweb logo"></p>
+
 # b3pyweb – web admin for b3py
 
 An Echelon-like web admin for [b3py](https://github.com/Chris-The-Tuner/b3py) bots.
