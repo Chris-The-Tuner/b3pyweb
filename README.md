@@ -211,4 +211,4 @@ data/              SQLite database (if data_dir is not changed)
 
 ## License
 
-GPL-2.0-or-later, like b3py.
+GPL-2.0, like b3py.
